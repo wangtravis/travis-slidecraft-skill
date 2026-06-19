@@ -1,0 +1,7 @@
+interface:
+  display_name: "Travis SlideCraft"
+  short_description: "Create distinctive HTML slide decks"
+  default_prompt: "Use $travis-slidecraft-skill to create a distinctive browser-native presentation deck."
+
+policy:
+  allow_implicit_invocation: true
